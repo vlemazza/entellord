@@ -41,7 +41,7 @@ public class DiscordMessageMapper {
             embed.setAuthor(DiscordEmbedText.truncate(post.getAuthor(), 256));
         }
         if (post.getText() != null && !post.getText().isBlank()) {
-            embed.setDescription(DiscordEmbedText.truncate(post.getText(), 4096));
+            embed.setDescription(DiscordEmbedText.truncate(">>> ".concat(post.getText()), 4096));
         }
         DiscordFooter footer = DiscordFooter.findFor(post);
 
