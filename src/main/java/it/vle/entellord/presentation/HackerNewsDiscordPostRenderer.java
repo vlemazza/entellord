@@ -15,7 +15,6 @@ public class HackerNewsDiscordPostRenderer implements DiscordPostRenderer {
     public void render(ExtractedPost post, EmbedBuilder embed) {
         ExtractedPostHackerNews hackerNews = (ExtractedPostHackerNews) post;
         embed.setTitle(DiscordEmbedText.truncate(hackerNews.getTitle(), 256), hackerNews.getUrl());
-        embed.addField("Type", hackerNews.getType(), true);
         embed.addField("Score", hackerNews.getScore(), true);
     }
 }
