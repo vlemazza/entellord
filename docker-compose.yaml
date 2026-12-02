@@ -9,6 +9,7 @@ services:
       - ./.env
     environment:
       GALLERY_DL_CONFIG: ${GALLERY_DL_CONFIG:-/app/config/gallery-dl.conf}
+      YTDLP_MAX_VIDEO_DURATION_SECONDS: ${YTDLP_MAX_VIDEO_DURATION_SECONDS:-600}
     volumes:
       - ../config:/app/config:ro
     restart: unless-stopped

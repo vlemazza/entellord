@@ -1,7 +1,7 @@
 package it.vle.entellord.presentation;
 
-import it.vle.entellocore.model.ExtractedPost;
-import it.vle.entellocore.model.ExtractedPostBluesky;
+import it.vle.entellocore.model.post.ExtractedPost;
+import it.vle.entellocore.model.post.ExtractedPostBluesky;
 import net.dv8tion.jda.api.EmbedBuilder;
 
 public class BlueskyDiscordPostRenderer implements DiscordPostRenderer {

@@ -1,7 +1,7 @@
 package it.vle.entellord.presentation;
 
-import it.vle.entellocore.model.ExtractedPost;
-import it.vle.entellocore.model.ExtractedPostYoutube;
+import it.vle.entellocore.model.post.ExtractedPost;
+import it.vle.entellocore.model.post.ExtractedPostYoutube;
 import net.dv8tion.jda.api.EmbedBuilder;
 
 public class YoutubeDiscordPostRenderer implements DiscordPostRenderer {

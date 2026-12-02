@@ -1,7 +1,7 @@
 package it.vle.entellord.presentation;
 
-import it.vle.entellocore.model.ExtractedPost;
-import it.vle.entellocore.model.ExtractedPostTumblr;
+import it.vle.entellocore.model.post.ExtractedPost;
+import it.vle.entellocore.model.post.ExtractedPostTumblr;
 import net.dv8tion.jda.api.EmbedBuilder;
 
 public class TumblrDiscordPostRenderer implements DiscordPostRenderer {

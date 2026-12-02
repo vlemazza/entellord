@@ -1,7 +1,7 @@
 package it.vle.entellord.presentation;
 
-import it.vle.entellocore.model.ExtractedPost;
-import it.vle.entellocore.model.ExtractedPostTwitter;
+import it.vle.entellocore.model.post.ExtractedPost;
+import it.vle.entellocore.model.post.ExtractedPostTwitter;
 import net.dv8tion.jda.api.EmbedBuilder;
 
 import java.util.Objects;

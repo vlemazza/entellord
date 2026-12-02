@@ -1,6 +1,6 @@
 package it.vle.entellord.presentation;
 
-import it.vle.entellocore.model.*;
+import it.vle.entellocore.model.post.*;
 
 import java.util.Map;
 

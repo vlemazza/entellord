@@ -1,6 +1,6 @@
 package it.vle.entellord.service;
 
-import it.vle.entellocore.model.ExtractedPost;
+import it.vle.entellocore.model.post.ExtractedPost;
 import it.vle.entellocore.service.media.MediaProcessor;
 import it.vle.entellord.presentation.DiscordMessageMapper;
 import net.dv8tion.jda.api.EmbedBuilder;

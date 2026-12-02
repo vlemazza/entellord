@@ -1,7 +1,7 @@
 package it.vle.entellord.presentation;
 
-import it.vle.entellocore.model.ExtractedPost;
-import it.vle.entellocore.model.ExtractedPostAO3;
+import it.vle.entellocore.model.post.ExtractedPost;
+import it.vle.entellocore.model.post.ExtractedPostAO3;
 import net.dv8tion.jda.api.EmbedBuilder;
 
 public class Ao3DiscordPostRenderer implements DiscordPostRenderer {
