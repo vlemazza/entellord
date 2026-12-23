@@ -12,7 +12,7 @@
     <properties>
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <jda.version>6.5.0</jda.version>
+        <jda.version>6.8.0</jda.version>
         <entellocore.version>1.0.0</entellocore.version>
     </properties>
 
@@ -46,7 +46,7 @@
     </dependencies>
 
     <build>
-        <finalName>entello</finalName>
+        <finalName>entellord</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
